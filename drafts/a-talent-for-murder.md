@@ -11,4 +11,4 @@ foodPairing: "Truffle fries."
 categories: ["Great cast", "Thriller", "Just for fun"]
 image: "/posters/a-talent-for-murder.jpg"
 ---
-
+In the category of movies just for fun, this one was perfect for a Saturday night in, and you can never go wrong with Helen Mirren - always a joy to watch on screen; she is perfect in the role of an aging Patricia Highsmith, cooped up in her remote Switzerland home.
