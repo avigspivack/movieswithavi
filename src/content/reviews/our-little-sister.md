@@ -1,6 +1,6 @@
 ---
 title: "Our Little Sister"
-date: 2026-12-20
+date: 2026-12-25
 rating: "3.92/4 (aka A beautiful, gentle film from the master Koreeda.)"
 ratingNum: 3.92
 ratingText: "A beautiful, gentle film from the master Koreeda."
