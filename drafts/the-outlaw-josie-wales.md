@@ -1,9 +1,10 @@
 ---
 title: "The Outlaw Josie Wales"
-date: 2026-12-23
-rating: "3.96/4"
+date: 2026-12-27
+rating: "3.96/4 (aka One of the great westerns.)"
 ratingNum: 3.96
-categories: []
+ratingText: "One of the great westerns."
+categories: ["western", "Eastwood", "Thriller"]
 image: "/posters/the-outlaw-josie-wales.jpg"
 ---
 
